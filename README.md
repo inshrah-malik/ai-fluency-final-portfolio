@@ -8,9 +8,7 @@ This repository contains my completed General AI Fluency track work, project doc
 
 ### FL-01
 
-File 1: Capture.PNG
-File 2: Capturehn.PNG
-File 3: PORTFOLIO.PNG
+File 1: https://dmjmwmqugoeuhnyplpep.supabase.co/storage/v1/object/sign/submission-files/d7b2ce33-1cb1-45ec-9475-ceef285a9cf0/010919dd-f1b5-4e50-9d5f-906b1f5a9059/d034eae7-0b11-46c8-a6d2-f441f0397d97-PORTFOLIO.PNG?token=eyJraWQiOiIwMjY0ZTU4MS1mZDM4LTQ4YmMtYjc0Yy1lMTQzOGE1ZTQzZDkiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJzdWJtaXNzaW9uLWZpbGVzL2Q3YjJjZTMzLTFjYjEtNDVlYy05NDc1LWNlZWYyODVhOWNmMC8wMTA5MTlkZC1mMWI1LTRlNTAtOWQ1Zi05MDZiMWY1YTkwNTkvZDAzNGVhZTctMGIxMS00NmM4LWE2ZDItZjQ0MWYwMzk3ZDk3LVBPUlRGT0xJTy5QTkciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3ODQ3MzUwLCJleHAiOjE3ODc4NDc0MTB9.5ght2KLiiJyu_DMjHp3Dxfsz3Cu5ivf7raUf8zwTJJ8
 
 ### FL-02
 
